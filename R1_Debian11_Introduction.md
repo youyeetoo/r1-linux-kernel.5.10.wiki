@@ -62,6 +62,7 @@ For customization needs, please contact: sales@youyeetoo.com
 - 30PIN extension pin
 
 ![](https://wiki.youyeetoo.com/r1/30pin/%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_20240624170726.png)
+
 |Num| Pin | Pin type | Default Pin type | Default IO Pull | Pull Resistor,Normal |Voltage/V|Support Drive strength|Default IO Driver strength| Func1 | Func2 | Func3 | Func4| Func5 | Func6 |Func7 | Func8 | Func9 | Func10 |
 | :--- | :---  | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |:--- |:--- |:--- |:--- |:--- |:--- |
 |1| DC_5V |||||5V |  ||| | |  |  |||| | |
